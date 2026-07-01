@@ -44,9 +44,10 @@ META = dict(
     title="Golf Memorabilia Collection",
     logo="assets/welcome.jpg",       # produced from resources/logos/dad1.JPG
     logo_source=os.path.join("logos", "dad1.JPG"),
-    welcome=("Welcome to my golf memorabilia collection. I've spent more than 40 years attending golf "
-             "tournaments, collecting autographs, and preserving memories from the game and its greatest "
-             "players. This site is a way to share that collection and document the stories behind each piece."),
+    welcome=("My name is Keith Morgan. Welcome to my golf memorabilia collection. I've spent more than 40 "
+             "years attending golf tournaments, collecting autographs, and preserving memories from the game "
+             "and its greatest players. This site is a way to share that collection and document the stories "
+             "behind each piece."),
 )
 
 # --- Structured inventory (data of record) -----------------------------------
