@@ -1,0 +1,16 @@
+# Local Claude Code tooling / skills library (not part of the catalog)
+.claude/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Temp image crops used during analysis
+output/_sig*.jpg

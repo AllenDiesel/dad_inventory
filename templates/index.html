@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golf Memorabilia Collection</title>
+<link rel="stylesheet" href="assets/catalog.css">
+</head>
+<body id="landing">
+<header class="site">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <div class="mark" aria-hidden="true"></div>
+      <div>
+        <h1>Golf Memorabilia Collection</h1>
+        <p>Masters &amp; More</p>
+      </div>
+    </a>
+    <div class="authbar" id="authbar"></div>
+  </div>
+</header>
+
+<section class="hero" id="hero"></section>
+
+<div class="controls">
+  <div class="filters">
+    <div class="field"><label for="f-player">Player</label><select id="f-player"></select></div>
+    <div class="field"><label for="f-type">Item Type</label><select id="f-type"></select></div>
+  </div>
+  <div class="filters-footer">
+    <span class="count" id="count"></span>
+    <button class="btn btn-ghost" id="clear">Clear filters</button>
+  </div>
+</div>
+
+<div id="browse">
+  <div class="section-head"><h3>Browse by category</h3></div>
+  <div class="cat-tiles" id="cat-tiles"></div>
+</div>
+
+<main id="results" hidden></main>
+
+<footer class="site">
+  Static catalog &middot; No accounts required to browse &middot; AI autograph suggestions are never treated as confirmed.
+  <span class="note">Owner editing is a local convenience gate, not account security.</span>
+</footer>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-title">
+  <div class="modal">
+    <button class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+    <div class="modal-grid" id="modal-body"></div>
+  </div>
+</div>
+
+<script src="assets/data.js"></script>
+<script src="assets/catalog.js"></script>
+</body>
+</html>
